@@ -1,0 +1,1 @@
+tesseract.js, tesseract.js-core, tessdata, pdf.js: Apache License 2.0. https://github.com/naptha/tesseract.js https://github.com/tesseract-ocr/tessdata_best https://github.com/mozilla/pdf.js
